@@ -1,0 +1,52 @@
+# Nmap 7.98 scan initiated Sat Nov 28 20:02:22 2026 as: /usr/lib/nmap/nmap --privileged -sC -sV -p- -T4 -oN /home/nagato/ad-lab/walkthrough/scans/ws01.txt 192.168.122.20
+Nmap scan report for 192.168.122.20
+Host is up (0.00089s latency).
+Not shown: 65518 closed tcp ports (reset)
+PORT      STATE SERVICE       VERSION
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp   open  microsoft-ds?
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+|_ssl-date: 2026-11-28T19:04:08+00:00; 0s from scanner time.
+| ssl-cert: Subject: commonName=WS01.esi-sba.cys
+| Not valid before: 2026-11-22T21:54:54
+|_Not valid after:  2027-05-24T21:54:54
+| rdp-ntlm-info: 
+|   Target_Name: ESI-SBA
+|   NetBIOS_Domain_Name: ESI-SBA
+|   NetBIOS_Computer_Name: WS01
+|   DNS_Domain_Name: esi-sba.cys
+|   DNS_Computer_Name: WS01.esi-sba.cys
+|   Product_Version: 10.0.19041
+|_  System_Time: 2026-11-28T19:04:01+00:00
+5040/tcp  open  unknown
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-title: Not Found
+|_http-server-header: Microsoft-HTTPAPI/2.0
+7680/tcp  open  pando-pub?
+47001/tcp open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-title: Not Found
+|_http-server-header: Microsoft-HTTPAPI/2.0
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+49667/tcp open  msrpc         Microsoft Windows RPC
+49668/tcp open  msrpc         Microsoft Windows RPC
+49669/tcp open  msrpc         Microsoft Windows RPC
+49670/tcp open  msrpc         Microsoft Windows RPC
+49671/tcp open  msrpc         Microsoft Windows RPC
+52343/tcp open  msrpc         Microsoft Windows RPC
+MAC Address: 52:54:00:78:1B:BA (QEMU virtual NIC)
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled but not required
+|_nbstat: NetBIOS name: WS01, NetBIOS user: <unknown>, NetBIOS MAC: 52:54:00:78:1b:ba (QEMU virtual NIC)
+| smb2-time: 
+|   date: 2026-11-28T19:04:00
+|_  start_date: N/A
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Nov 28 20:04:08 2026 -- 1 IP address (1 host up) scanned in 105.77 seconds

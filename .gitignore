@@ -1,0 +1,6 @@
+# Kerberos credential caches and other secrets
+*.ccache
+
+# Presentations are delivered separately
+lab_presentation/
+presentation/
