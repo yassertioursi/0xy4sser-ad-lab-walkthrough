@@ -535,7 +535,9 @@
 
   ![Mitigations](figures/mitigations.png)
 
-  ![Thank you](figures/thank_u.png)
+<p align="center">
+  <img src="figures/thank_u.png" alt="Thank you">
+</p>
 
 
 
